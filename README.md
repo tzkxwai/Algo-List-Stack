@@ -1,1 +1,1 @@
-# Algo-List-Stack
+![КТ 1  /  Связный список и стек](result.png)
